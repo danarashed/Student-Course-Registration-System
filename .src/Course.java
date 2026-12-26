@@ -30,6 +30,8 @@ private int capacity;
         System.out.println("Course ID ="+ courseID );
         System.out.println("Course Name="+ courseName);
         System.out.println("Credit Hours="+ creditHours);
+        System.out.println("Capacity="+ capacity);
+
     }
     
 }
