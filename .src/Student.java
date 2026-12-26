@@ -1,8 +1,11 @@
+import java.util.ArrayList;
+
 public class Student {
 
     private String studentId;
     private String name;
     private String contactInfo;
+    private ArrayList<Course> registeredCourses;
 
     // Constructor
     public Student(String studentId, String name, String contactInfo) {
@@ -10,6 +13,7 @@ public class Student {
         this.studentId = validateStudentId(studentId);
         this.name = validateName(name);
         this.contactInfo = validateContactInfo(contactInfo);
+        this.registeredCourses = new ArrayList<>();
     }
 
     // Validate Student ID
@@ -59,6 +63,37 @@ public class Student {
 
     public String getContactInfo() {
         return contactInfo;
+    }
+
+    public ArrayList<Course> getRegisteredCourses() {
+        return registeredCourses;
+    }
+
+    // Check if the student is already registered in a course
+    public boolean isRegisteredForCourse(String courseId) {
+
+        if (courseId == null) {
+            return false;
+        }
+
+        for (Course course : registeredCourses) {
+            if (course.getCourseID().equalsIgnoreCase(courseId.trim())) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    // Register a course for the student
+    public boolean addCourse(Course course) {
+
+        if (course == null || isRegisteredForCourse(course.getCourseID())) {
+            return false;
+        }
+
+        registeredCourses.add(course);
+        return true;
     }
 
     // Display student information
