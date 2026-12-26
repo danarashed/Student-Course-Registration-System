@@ -1,4 +1,4 @@
-public class Registration {
+public class CourseManager {
  private ArrayList <Course> Courses= new ArrayList<>();
 public void addCourse(Course course) { 
 for (Course course1: Courses){
