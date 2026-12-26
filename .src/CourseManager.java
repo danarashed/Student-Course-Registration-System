@@ -20,16 +20,11 @@ public void removeCourse(String courseID) {
  public Course findCourseByID(String courseID) {
         for (Course course1 : Courses) {
             if (course1.getCourseID().equals(courseID)) {
-                return course1;
-            }
-        }
-
+                return course1; }}
         return null;
     }
 public void AvailableCourse(){
     if (Courses.isEmpty())
         System.out.println("No courses available");
     for(Course course1 : Courses)
-        course1.courseInfo();
-}
-}
+        course1.courseInfo();}}
