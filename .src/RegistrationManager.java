@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class RegistrationManager {
@@ -50,5 +51,37 @@ public class RegistrationManager {
         // 7. Add the course to the student's courses list
         student.addCourse(course);
         System.out.println("Student registered in course successfully!");
+    }
+
+    // Display all courses registered by a student
+    public void displayStudentCourses() {
+
+        // 1. Ask for the student ID
+        System.out.print("Enter student ID: ");
+        String studentId = scanner.nextLine();
+
+        // 2. Search for the student
+        Student student = studentManager.findStudentById(studentId);
+
+        if (student == null) {
+            System.out.println("Student not found!");
+            return;
+        }
+
+        // 3. Display all courses registered by the student
+        ArrayList<Course> courses = student.getRegisteredCourses();
+
+        // 4. Show a suitable message if the student is not registered in any course
+        if (courses.isEmpty()) {
+            System.out.println("Student is not registered in any course!");
+            return;
+        }
+
+        System.out.println("===== Courses Registered by " + student.getName() + " =====");
+
+        for (Course course : courses) {
+            course.courseInfo();
+            System.out.println("------------------------");
+        }
     }
 }
