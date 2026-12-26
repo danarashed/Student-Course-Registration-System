@@ -1,16 +1,18 @@
 public class Course {
 private String courseID, courseName;
 private int creditHours;
+private int capacity;
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
         // TODO code application logic here
     }
-    public Course(String courseID, String courseName, int creditHours){
+    public Course(String courseID, String courseName, int creditHours, int capacity){
     this.courseID= courseID;
     this.courseName= courseName;
     this.creditHours= creditHours;
+    this.capacity= capacity;
     }
     public String getCourseID(){
       return courseID;  
@@ -20,6 +22,9 @@ private int creditHours;
     }
     public int getcreditHours(){
         return creditHours;
+    }
+     public int getcapacity (){
+     return capacity;   
     }
     public void courseInfo(){
         System.out.println("Course ID ="+ courseID );
