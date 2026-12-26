@@ -1,3 +1,6 @@
+
+import java.util.ArrayList;
+
 public class CourseManager {
  private ArrayList <Course> Courses= new ArrayList<>();
 public void addCourse(Course course) { 
