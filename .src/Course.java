@@ -7,7 +7,7 @@ private int creditHours;
     public static void main(String[] args) {
         // TODO code application logic here
     }
-    public Course(String cousreID, String courseName, int creditHours){
+    public Course(String courseID, String courseName, int creditHours){
     this.courseID= courseID;
     this.courseName= courseName;
     this.creditHours= creditHours;
