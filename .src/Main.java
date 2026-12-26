@@ -11,5 +11,15 @@ public class Main {
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             System.out.println("i = " + i);
         }
+        Registration r = new Registration();
+
+Course c1 = new Course("CS101", "Java", 3);
+Course c2 = new Course("CS102", "Database", 3);
+Course c3 = new Course("CS101", "Python", 4);
+
+r.addCourse(c1);
+r.addCourse(c2);
+r.addCourse(c3);  
+r.AvailableCourse();
     }
 }
